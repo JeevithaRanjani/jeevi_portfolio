@@ -1,8 +1,6 @@
-import React, { useEffect,useRef } from "react";
+import React, { useEffect } from "react";
 import {
   motion,
-  useScroll,
-  useTransform,
 } from "framer-motion";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
