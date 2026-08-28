@@ -1,8 +1,8 @@
-import { FaGithub } from "react-icons/fa";
+import { BriefcaseBusiness, Rocket } from "lucide-react";
 
 const Sidebar = () => {
   return (
-    <section className="relative overflow-hidden min-h-screen bg-[#f4f8fc]">
+    <section id="home" className="relative overflow-hidden min-h-screen bg-[#f4f8fc]">
 
       {/* GRID */}
       <div className="absolute inset-0 opacity-40 bg-[linear-gradient(to_right,#dbe7f3_1px,transparent_1px),linear-gradient(to_bottom,#dbe7f3_1px,transparent_1px)] bg-[size:48px_48px]" />
@@ -16,7 +16,7 @@ const Sidebar = () => {
             <span className="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
 
             <p className="text-sm text-gray-600 tracking-wide">
-              Available for senior frontend & full-stack roles · 2026
+              Open to Full-Stack & PHP Developer Roles · 2026
             </p>
           </div>
         </div>
@@ -28,23 +28,23 @@ const Sidebar = () => {
           <div>
 
             {/* HEADING */}
-            <h1 className="font-serif font-light text-[42px] sm:text-[58px] lg:text-[88px] leading-[0.9] tracking-[-4px] text-black">
+            <h1 className="font-serif font-light text-[38px] sm:text-[54px] lg:text-[84px] leading-[0.9] tracking-[-4px] text-black">
 
-              Crafting digital
+              Building scalable
 
               <br />
 
               <span className="italic text-[#0e4fae] font-normal">
-                experiences
+                web solutions
               </span>{" "}
               that
 
               <br />
 
-              feel{" "}
+              drive business{" "}
 
               <span className="text-[#1f8fff]">
-                effortless.
+                 growth.
               </span>
             </h1>
 
@@ -57,55 +57,58 @@ const Sidebar = () => {
                 I'm{" "}
 
                 <span className="font-semibold text-black">
-                  Jeevitha
+                  Jeevitha Ranjani
                 </span>
-                , a{" "}6
+                , a{" "}
                 <span className="text-[#1570ef] font-semibold">
-                  Frontend Developer
+                  PHP & React Full Stack Developer
                 </span>
               </p>
             </div>
 
             {/* DESCRIPTION */}
-            <p className="mt-10 max-w-[760px] font-Inter,ui-sans-serif,system-ui text-[17px] leading-[1.7] text-gray-600">
-              Building modern, scalable, and high-performance
-              digital experiences for ambitious startups and
-              global teams — from interface to infrastructure.
+            <p className="mt-10 max-w-[760px] font-Inter,ui-sans-serif,system-ui text-[16 px] leading-[1.7] text-gray-600">
+              Developing ERP, CRM, HRMS, Finance, and Flight Booking applications using PHP, React.js, and MySQL. Experienced in building responsive web applications, managing deployments with Hostinger and cPanel, and delivering reliable business solutions.
             </p>
 
             {/* BUTTONS */}
 <div className="flex flex-wrap items-center gap-5 mt-14"> 
-  <button className="px-4 py-2 rounded-full bg-[#0f172a] font-Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif text-[12.5px] text-white text-lg font-medium shadow-lg hover:scale-105 duration-300">
+  <a href="#contact" className="px-4 py-2 rounded-full bg-[#0f172a] font-Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif text-[14px] text-white shadow-lg hover:scale-105 duration-300">
      Hire me ↗ 
-    </button> 
+    </a> 
      
-    <button className="px-4 py-2 rounded-full bg-white/80 backdrop-blur-xl border border-white shadow-md font-Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif text-[12.5px] text-lg text-gray-800 hover:scale-105 transition-all duration-300">
+    <a href="#projects" className="px-4 py-2 rounded-full bg-white/80 backdrop-blur-xl border border-white shadow-md font-Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif text-[14px] text-gray-800 hover:scale-105 transition-all duration-300">
       View projects 
-    </button> 
+    </a> 
       
-    <button className="px-4 py-3 rounded-full bg-gradient-to-r from-blue-600 to-purple-600 text-white font-Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif text-[12.5px] font-medium shadow-lg hover:shadow-2xl hover:scale-105 transition-all duration-300"> 
+    <a href="/assests/Jeevitha Ranjani.pdf" download="Jeevitha-Ranjani-Resume.pdf" className="px-4 py-2 rounded-full bg-gradient-to-r from-blue-600 to-purple-600 text-white font-Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif text-[14px] shadow-lg hover:shadow-2xl hover:scale-105 transition-all duration-300"> 
       Download Resume ↗ 
-    </button> 
+    </a> 
         </div>
 
             {/* SKILLS */}
 <div className="mt-16 max-w-[650px] overflow-hidden">
   <div className="flex gap-4 animate-marquee w-max">
     {[
-      "Tailwind",
-      "Figma",
-      "AWS",
-      "Prisma",
+      "PHP",
       "React",
-      "TypeScript",
-      "Next.js",
-      "Tailwind",
-      "Figma",
-      "AWS",
-      "Prisma",
+      "JavaScript",
+      "MySQL",
+      "MongoDB",
+      "Bootstrap",
+      "WordPress",
+      "Git",
+      "Hostinger",
+      "PHP",
       "React",
-      "TypeScript",
-      "Next.js",
+      "JavaScript",
+      "MySQL",
+      "MongoDB",
+      "Bootstrap",
+      "WordPress",
+      "Git",
+      "Hostinger",
+
     ].map((item, index) => (
       <div
         key={index}
@@ -119,47 +122,49 @@ const Sidebar = () => {
           </div>
 
           {/* RIGHT IMAGE SIDE */}
-<div className="relative flex justify-center lg:justify-end">
+<div className="relative flex justify-center lg:justify-end bottom-10">
 
   {/* OVAL IMAGE */}
-  <div className="w-[270px] h-[300px] lg:w-[470px] mb-14 lg:h-[510px] rounded-[50%] overflow-hidden bg-[#8dc4ff] shadow-[0_40px_100px_rgba(59,130,246,0.25)]">
+  <div className="w-[250px] h-[280px] lg:w-[450px] mb-22 lg:h-[490px] rounded-[50%] overflow-hidden bg-[#8dc4ff] shadow-[0_40px_100px_rgba(59,130,246,0.25)]">
     <img
-      src="/profile.png"
+      src="/assests/photo.jpeg"
       alt="profile"
       className="w-full h-full object-cover"
     />
   </div>
 
   {/* GITHUB CARD */}
-<div className="absolute top-9 left-[-70px] z-10 float-slow bg-white/75 backdrop-blur-2xl rounded-[32px] p-5 shadow-[0_20px_60px_rgba(0,0,0,0.12)] border border-white/60 w-[200px]">
+<div className="absolute top-9 left-[-50px] z-10 float-slow bg-white/75 backdrop-blur-2xl rounded-[32px] p-5 shadow-[0_20px_60px_rgba(0,0,0,0.12)] border border-white/60 w-[200px]">
 
   <div className="flex items-center font-Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif gap-2 text-gray-700 text-[11px]">
-    <FaGithub className="text-lg text-gray-700" />
-    <span>GitHub</span>
+      <BriefcaseBusiness className="w-5 h-5 text-gray-700" />
+
+    <span>Experience</span>
   </div>
 
-  <h3 className="text-2xl font-Instrument Serif, Cormorant Garamond, ui-serif, Georgia, serif mt-3 text-black">
-    1.2k
+  <h3 className="text-[17px] font-Instrument Serif, Cormorant Garamond, ui-serif, Georgia, serif mt-3 text-black">
+    2+ Years
   </h3>
 
-  <p className="text-sm font-Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif text-gray-500 mt-2">
-    contributions this year
+  <p className="text-[11px] font-Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif text-gray-500 mt-2">
+    Professional Development
   </p>
 
 </div>
 
   {/* PROJECT CARD */}
-<div className="absolute top-[38%] right-[-80px] z-30 float-medium bg-white/75 backdrop-blur-2xl rounded-[30px] p-5 shadow-[0_20px_60px_rgba(0,0,0,0.12)] border border-white/60 w-[270px]">
+<div className="absolute top-[28%] right-[-40px] z-30 float-medium bg-white/75 backdrop-blur-2xl rounded-[30px] p-5 shadow-[0_20px_60px_rgba(0,0,0,0.12)] border border-white/60 w-[220px]">
 
-  <p className="text-sm font-Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif text-gray-500">
-    Currently shipping
-  </p>
+    <div className="flex items-center font-Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif gap-2 text-gray-700 text-[11px]">
+      <Rocket className="w-5 h-5 text-gray-700" />
 
-  <h3 className="font-semibold text-xl mt-2">
-    Atlas — AI Dashboard
+    <span>Currently Working</span>
+  </div>
+   <h3 className="text-[16px] font-Instrument Serif, Cormorant Garamond, ui-serif, Georgia, serif mt-3 text-black">
+    ERP • CRM • HRMS
   </h3>
 
-  <div className="w-full h-2 rounded-full bg-slate-200 mt-4 overflow-hidden">
+  <div className="w-full h-1 rounded-full bg-slate-200 mt-4 overflow-hidden">
     <div className="h-full w-[75%] bg-blue-500 rounded-full"></div>
   </div>
 
@@ -169,27 +174,27 @@ const Sidebar = () => {
 <div className="absolute bottom-8 left-[30px] z-30 float-fast bg-white/75 backdrop-blur-2xl rounded-[30px] px-5 py-4 shadow-[0_20px_60px_rgba(0,0,0,0.12)] border border-white/60 flex items-center gap-4">
 
   <div className="w-14 h-14 rounded-full bg-blue-500 flex items-center justify-center text-white text-xl">
-    ★
+    <span className="text-yellow-500 text-lg">💡</span>
   </div>
 
   <div>
-    <h3 className="font-bold text-xl">
-      5.0 rating
+    <h3 className="font-bold text-[16px]">
+      Tech Stack
     </h3>
 
-    <p className="text-sm text-gray-500">
-      from 38 recruiters & clients
+    <p className="top-1 text-[13px] text-gray-500">
+      Deployment, Hostinger, cPanel Management
     </p>
   </div>
 
 </div>
 
   {/* LEFT ICON */}
-<div className="absolute bottom-36 left-[-20px] float-medium w-14 h-14 rounded-full bg-white/80 backdrop-blur-xl shadow-xl flex items-center justify-center text-yellow-500 text-2xl z-30">
+<div className="absolute bottom-32 left-[-20px] float-medium w-14 h-14 rounded-full bg-white/80 backdrop-blur-xl shadow-xl flex items-center justify-center text-yellow-500 text-2xl z-30">
   ⚡
 </div>
 
-<div className="absolute bottom-24 right-[-25px] float-slow w-16 h-16 rounded-2xl bg-white/80 backdrop-blur-xl shadow-xl flex items-center justify-center text-blue-600 text-xl z-30">
+<div className="absolute bottom-34 right-[-25px] float-slow w-16 h-16 rounded-2xl bg-white/80 backdrop-blur-xl shadow-xl flex items-center justify-center text-blue-600 text-xl z-30">
   {"</>"}
 </div>
 
