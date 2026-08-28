@@ -5,7 +5,6 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import {
 Briefcase,
 GraduationCap,
-Cpu
 } from "lucide-react";
 
 gsap.registerPlugin(ScrollTrigger);

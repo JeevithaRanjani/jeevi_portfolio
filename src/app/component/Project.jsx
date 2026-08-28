@@ -1,4 +1,3 @@
-import { useEffect, useRef, useState } from "react";
 import ProjectSlider from "./ProjectSlider";
 import {
   Plane,
