@@ -6,6 +6,7 @@ import {
   Globe,
   Building2,
   GraduationCap,
+  ShieldCheck,
 } from "lucide-react";
 
 const Project = () => {
@@ -88,6 +89,20 @@ const Project = () => {
       description:
         "Educational platform for student management, course details and online communication.",
       tags: ["PHP", "MySQL", "Bootstrap"],
+    },
+      {
+      id: "07",
+      category: "Security Solutions / E-Commerce Website",
+       icon: ShieldCheck,
+      title: "Ultra Tech Security Solutions",
+      images: [
+        "/assests/ultra1.png",
+        "/assests/ultra2.png",
+        "/assests/ultra3.png",
+      ],
+      description:
+    "A security solutions website featuring product catalogues, detailed specifications, product comparisons, wishlists, and customer enquiry management for security equipment.",
+      tags: ["WordPress", "WooCommerce", "Responsive Design"],
     },
   ];
 
