@@ -111,9 +111,9 @@ const Project = () => {
   icon: CalendarDays,
   title: "Vizhi Events",
   images: [
-    "/assests/vizhievents1.png",
-    "/assests/vizhievents2.png",
-    "/assests/vizhievents3.png",
+    "/assests/vizhi1.png",
+    "/assests/vizhi2.png",
+    "/assests/vizhi3.png",
   ],
   description:
     "A premium event management platform showcasing wedding planning, birthday celebrations, corporate events, catering, decorations, photography, event galleries, and customized packages with customer enquiry options.",
