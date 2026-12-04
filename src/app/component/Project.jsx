@@ -7,6 +7,7 @@ import {
   Building2,
   GraduationCap,
   ShieldCheck,
+  CalendarDays,
 } from "lucide-react";
 
 const Project = () => {
@@ -104,6 +105,20 @@ const Project = () => {
     "A security solutions website featuring product catalogues, detailed specifications, product comparisons, wishlists, and customer enquiry management for security equipment.",
       tags: ["WordPress", "WooCommerce", "Responsive Design"],
     },
+  {
+  id: "08",
+  category: "Event Management Website",
+  icon: CalendarDays,
+  title: "Vizhi Events",
+  images: [
+    "/assests/vizhievents1.png",
+    "/assests/vizhievents2.png",
+    "/assests/vizhievents3.png",
+  ],
+  description:
+    "A premium event management platform showcasing wedding planning, birthday celebrations, corporate events, catering, decorations, photography, event galleries, and customized packages with customer enquiry options.",
+  tags: ["PHP", "MySQL", "Bootstrap"],
+},
   ];
 
   return (
